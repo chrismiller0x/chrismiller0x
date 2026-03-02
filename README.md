@@ -1,16 +1,19 @@
-## Hi there 👋
+# Chris Miller
 
-<!--
-**chrismiller0x/chrismiller0x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Kotlin Backend & Multiplatform Engineer
+Ktor * Compose Multiplatform * Multi-Tenant Systems * Cloud Delployment
 
-Here are some ideas to get you started:
+# About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build systems with a focus on clean architecture, multi-tenant design,
+and deterministic rule-based engines.
+
+I emphasize:
+  : Modular architecture
+  : API design and structured error handling
+  : Database schema design
+  : Containerized deployment
+  : Production-oriented thinking
+
+# Projects
+
